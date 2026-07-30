@@ -1,0 +1,46 @@
+{
+  "data": {
+    "siteId": "b64425fd-076a-4e24-b9e4-094e30dfae41",
+    "name": "Casey's Lawn Service LLC",
+    "phone": "+1 207-991-3478",
+    "address": "119 Kelley Rd, Orono, ME 04473, USA",
+    "headline": "Orono's Trusted Plumber — Casey's Lawn Service LLC Has You Covered",
+    "aboutText": "Casey's Lawn Service LLC has been serving homeowners and businesses in Orono, ME and the surrounding area with reliable, honest plumbing work. Whether you've got a burst pipe at midnight or you're planning a full bathroom remodel, we show up on time and get the job done right. With a perfect 5-star rating from our customers, you can trust Casey's to treat your home like our own.",
+    "services": [
+      {
+        "name": "Emergency Callouts",
+        "blurb": "Plumbing emergencies don't keep business hours — Casey's is ready to respond fast when you need it most in the Orono area."
+      },
+      {
+        "name": "Boiler Repair & Installation",
+        "blurb": "From routine boiler servicing to full system replacements, Casey's keeps your home warm and your hot water running through Maine's tough winters."
+      },
+      {
+        "name": "Bathroom Installation",
+        "blurb": "Planning a new bathroom or a full remodel? Casey's handles all the plumbing from start to finish so your project runs smoothly."
+      },
+      {
+        "name": "Leak Detection",
+        "blurb": "A hidden leak can cause serious damage fast — Casey's uses proven techniques to track down and fix leaks before they become a costly problem."
+      }
+    ],
+    "rating": 5,
+    "reviewCount": 13,
+    "contactEmail": null
+  },
+  "paletteId": "electric-pink",
+  "templateId": "split",
+  "images": {
+    "hero": "./images/hero.png",
+    "service1": "./images/service1.png",
+    "service2": "./images/service2.png",
+    "service3": "./images/service3.png",
+    "service4": "./images/service4.png",
+    "reviewer1": "./images/reviewer1.png",
+    "reviewer2": "./images/reviewer2.png",
+    "reviewer3": "./images/reviewer3.png",
+    "reviewer4": "./images/reviewer4.png",
+    "reviewer5": "./images/reviewer5.png"
+  },
+  "appsScriptUrl": null
+}
